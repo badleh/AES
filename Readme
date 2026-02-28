@@ -1,0 +1,9 @@
+## This is an implementation of AES-128 encryption in C++. 
+
+
+* **It reads a 16-byte key from standard input, then processes input data in 16-byte blocks, encrypting each block using the AES algorithm and outputting the encrypted data to standard output.**
+
+The implementation includes key expansion, SubBytes, ShiftRows, MixColumns, and AddRoundKey steps as defined in the AES specification.
+
+* **Note:** This implementation does not include padding for incomplete blocks, so it assumes that the input data is a multiple of 16 bytes.
+
